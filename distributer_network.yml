@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: distributernetwork
+  datasource:
+    password: root
+    url: jdbc:mysql://localhost:3306/mydb
+    username: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true

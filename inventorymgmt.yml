@@ -1,0 +1,13 @@
+server:
+    port: 8081
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/inventorymgmtdb
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: root
+    
+  jpa:
+    show-sql: true
+    generate-ddl: false
