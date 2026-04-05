@@ -1,11 +1,14 @@
 spring:
-  application:
-    name: distributernetwork
   datasource:
-    password: root
-    url: jdbc:mysql://localhost:3306/mydb
+    url: jdbc:mysql://localhost:3306/distributorntwdb
+    driver-class-name: com.mysql.cj.jdbc.Driver
     username: root
+    password: root
+    
   jpa:
-    hibernate:
-      ddl-auto: update
     show-sql: true
+    generate-ddl: false
+    
+network:
+  businessType: wholesale
+  locationType: village    
